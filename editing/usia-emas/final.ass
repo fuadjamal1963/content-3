@@ -1,0 +1,471 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Display Black,84,&H00FFFFFF,&H00FFFFFF,&H64000000,&H8C000000,0,0,0,0,100,100,0,0,1,3,5,5,60,60,0,1
+Style: Label,JetBrains Mono SemiBold,34,&H00FFD9A8,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,4,0,1,0,2,5,0,0,0,1
+Style: Big,Inter Display Black,136,&H00FFFFFF,&H00FFFFFF,&H50000000,&H78000000,0,0,0,0,100,100,0,0,1,0,6,5,0,0,0,1
+Style: Glow,Inter Display Black,136,&H00FFE52E,&H00FFFFFF,&H00FFE52E,&H00000000,0,0,0,0,100,100,0,0,1,6,0,5,0,0,0,1
+Style: Pill,Inter Display ExtraBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,5,0,0,0,1
+Style: Box,Inter Display Black,10,&H00FFFFFF,&H00FFFFFF,&H00FFE52E,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:00:12.10,Label,,0,0,0,,{\pos(540,200)\fad(120,0)}HARI INI SAYA DI:
+Dialogue: 3,0:00:00.00,0:00:12.10,Glow,,0,0,0,,{\pos(703,300)\blur14\alpha&H40&\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,240,\fscx100\fscy100)}PANTAI
+Dialogue: 5,0:00:00.00,0:00:12.10,Big,,0,0,0,,{\pos(540,300)}{\fscx70\fscy70\alpha&HFF&\t(0,140,\fscx106\fscy106\alpha&H00&)\t(140,240,\fscx100\fscy100)}TEPI {\c&H00FFE52E&}PANTAI
+Dialogue: 4,0:00:00.12,0:00:12.10,Box,,0,0,0,,{\pos(319,379)\p1\bord4\blur6\1a&HFF&\3c&H00FFE52E&\3a&H30&}{\fad(180,0)}m 26.0 0 l 415.125 0 b 429.4848 0 441.125 11.6402 441.125 26.0 b 441.125 40.3598 429.4848 52 415.125 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 4,0:00:00.12,0:00:12.10,Box,,0,0,0,,{\pos(319,379)\p1\bord2.5\1c&H1A0E05&\1a&H50&\3c&H00FFE52E&}{\fad(180,0)}m 26.0 0 l 415.125 0 b 429.4848 0 441.125 11.6402 441.125 26.0 b 441.125 40.3598 429.4848 52 415.125 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 5,0:00:00.12,0:00:12.10,Pill,,0,0,0,,{\pos(540,406)\fad(180,0)}MUHASABAH USIA EMAS
+Dialogue: 5,0:00:12.10,0:00:25.00,Label,,0,0,0,,{\pos(540,200)\fad(120,0)}BETAPA CEPATNYA:
+Dialogue: 3,0:00:12.10,0:00:25.00,Glow,,0,0,0,,{\pos(762,300)\blur14\alpha&H40&\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,240,\fscx100\fscy100)}BERLALU
+Dialogue: 5,0:00:12.10,0:00:25.00,Big,,0,0,0,,{\pos(540,300)}{\fscx70\fscy70\alpha&HFF&\t(0,140,\fscx106\fscy106\alpha&H00&)\t(140,240,\fscx100\fscy100)}MASA {\c&H00FFE52E&}BERLALU
+Dialogue: 4,0:00:12.22,0:00:25.00,Box,,0,0,0,,{\pos(312,379)\p1\bord4\blur6\1a&HFF&\3c&H00FFE52E&\3a&H30&}{\fad(180,0)}m 26.0 0 l 430.671875 0 b 445.031675 0 456.671875 11.6402 456.671875 26.0 b 456.671875 40.3598 445.031675 52 430.671875 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 4,0:00:12.22,0:00:25.00,Box,,0,0,0,,{\pos(312,379)\p1\bord2.5\1c&H1A0E05&\1a&H50&\3c&H00FFE52E&}{\fad(180,0)}m 26.0 0 l 430.671875 0 b 445.031675 0 456.671875 11.6402 456.671875 26.0 b 456.671875 40.3598 445.031675 52 430.671875 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 5,0:00:12.22,0:00:25.00,Pill,,0,0,0,,{\pos(540,406)\fad(180,0)}DAHULU KITA PUN BEGITU
+Dialogue: 5,0:00:25.00,0:00:48.10,Label,,0,0,0,,{\pos(540,200)\fad(120,0)}BILA SEMAKIN DEWASA:
+Dialogue: 3,0:00:25.00,0:00:48.10,Glow,,0,0,0,,{\pos(687,300)\blur14\alpha&H40&\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,240,\fscx100\fscy100)}TA
+Dialogue: 5,0:00:25.00,0:00:48.10,Big,,0,0,0,,{\pos(540,300)}{\fscx70\fscy70\alpha&HFF&\t(0,140,\fscx106\fscy106\alpha&H00&)\t(140,240,\fscx100\fscy100)}HAR{\c&H00FFE52E&}TA
+Dialogue: 4,0:00:25.12,0:00:48.10,Box,,0,0,0,,{\pos(291,379)\p1\bord4\blur6\1a&HFF&\3c&H00FFE52E&\3a&H30&}{\fad(180,0)}m 26.0 0 l 471.5625 0 b 485.9223 0 497.5625 11.6402 497.5625 26.0 b 497.5625 40.3598 485.9223 52 471.5625 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 4,0:00:25.12,0:00:48.10,Box,,0,0,0,,{\pos(291,379)\p1\bord2.5\1c&H1A0E05&\1a&H50&\3c&H00FFE52E&}{\fad(180,0)}m 26.0 0 l 471.5625 0 b 485.9223 0 497.5625 11.6402 497.5625 26.0 b 497.5625 40.3598 485.9223 52 471.5625 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 5,0:00:25.12,0:00:48.10,Pill,,0,0,0,,{\pos(540,406)\fad(180,0)}PANGKAT • WANG • KERJAYA
+Dialogue: 5,0:00:48.10,0:01:11.20,Label,,0,0,0,,{\pos(540,200)\fad(120,0)}BILA MASUK KE:
+Dialogue: 3,0:00:48.10,0:01:11.20,Glow,,0,0,0,,{\pos(718,300)\blur14\alpha&H40&\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,240,\fscx100\fscy100)}EMAS
+Dialogue: 5,0:00:48.10,0:01:11.20,Big,,0,0,0,,{\pos(540,300)}{\fscx70\fscy70\alpha&HFF&\t(0,140,\fscx106\fscy106\alpha&H00&)\t(140,240,\fscx100\fscy100)}USIA {\c&H00FFE52E&}EMAS
+Dialogue: 4,0:00:48.22,0:01:11.20,Box,,0,0,0,,{\pos(282,379)\p1\bord4\blur6\1a&HFF&\3c&H00FFE52E&\3a&H30&}{\fad(180,0)}m 26.0 0 l 490.65625 0 b 505.01605 0 516.65625 11.6402 516.65625 26.0 b 516.65625 40.3598 505.01605 52 490.65625 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 4,0:00:48.22,0:01:11.20,Box,,0,0,0,,{\pos(282,379)\p1\bord2.5\1c&H1A0E05&\1a&H50&\3c&H00FFE52E&}{\fad(180,0)}m 26.0 0 l 490.65625 0 b 505.01605 0 516.65625 11.6402 516.65625 26.0 b 516.65625 40.3598 505.01605 52 490.65625 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 5,0:00:48.22,0:01:11.20,Pill,,0,0,0,,{\pos(540,406)\fad(180,0)}KEUTAMAAN HIDUP BERUBAH
+Dialogue: 5,0:01:11.20,0:01:33.40,Label,,0,0,0,,{\pos(540,200)\fad(120,0)}HARTA TAK DAPAT BELI:
+Dialogue: 5,0:01:11.20,0:01:33.40,Big,,0,0,0,,{\pos(540,300)}{\fscx70\fscy70\alpha&HFF&\t(0,140,\fscx106\fscy106\alpha&H00&)\t(140,240,\fscx100\fscy100)}SIHAT
+Dialogue: 4,0:01:11.32,0:01:33.40,Box,,0,0,0,,{\pos(302,379)\p1\bord4\blur6\1a&HFF&\3c&H00FFE52E&\3a&H30&}{\fad(180,0)}m 26.0 0 l 449.09375 0 b 463.45355 0 475.09375 11.6402 475.09375 26.0 b 475.09375 40.3598 463.45355 52 449.09375 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 4,0:01:11.32,0:01:33.40,Box,,0,0,0,,{\pos(302,379)\p1\bord2.5\1c&H1A0E05&\1a&H50&\3c&H00FFE52E&}{\fad(180,0)}m 26.0 0 l 449.09375 0 b 463.45355 0 475.09375 11.6402 475.09375 26.0 b 475.09375 40.3598 463.45355 52 449.09375 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 5,0:01:11.32,0:01:33.40,Pill,,0,0,0,,{\pos(540,406)\fad(180,0)}TUBUH SIHAT • TIDUR LENA
+Dialogue: 5,0:01:33.40,0:01:59.40,Label,,0,0,0,,{\pos(540,200)\fad(120,0)}JANGAN SESEKALI LUPA:
+Dialogue: 3,0:01:33.40,0:01:59.40,Glow,,0,0,0,,{\pos(684,300)\blur14\alpha&H40&\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,240,\fscx100\fscy100)}KITA
+Dialogue: 5,0:01:33.40,0:01:59.40,Big,,0,0,0,,{\pos(540,300)}{\fscx70\fscy70\alpha&HFF&\t(0,140,\fscx106\fscy106\alpha&H00&)\t(140,240,\fscx100\fscy100)}DIRI {\c&H00FFE52E&}KITA
+Dialogue: 4,0:01:33.52,0:01:59.40,Box,,0,0,0,,{\pos(332,379)\p1\bord4\blur6\1a&HFF&\3c&H00FFE52E&\3a&H30&}{\fad(180,0)}m 26.0 0 l 389.28125 0 b 403.64105 0 415.28125 11.6402 415.28125 26.0 b 415.28125 40.3598 403.64105 52 389.28125 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 4,0:01:33.52,0:01:59.40,Box,,0,0,0,,{\pos(332,379)\p1\bord2.5\1c&H1A0E05&\1a&H50&\3c&H00FFE52E&}{\fad(180,0)}m 26.0 0 l 389.28125 0 b 403.64105 0 415.28125 11.6402 415.28125 26.0 b 415.28125 40.3598 403.64105 52 389.28125 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 5,0:01:33.52,0:01:59.40,Pill,,0,0,0,,{\pos(540,406)\fad(180,0)}HIDUP INI IBARAT RODA
+Dialogue: 5,0:01:59.40,0:02:30.00,Label,,0,0,0,,{\pos(540,200)\fad(120,0)}SAHABAT-SAHABAT,
+Dialogue: 3,0:01:59.40,0:02:30.00,Glow,,0,0,0,,{\pos(818,300)\blur14\alpha&H40&\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,240,\fscx100\fscy100)}MASA
+Dialogue: 5,0:01:59.40,0:02:30.00,Big,,0,0,0,,{\pos(540,300)}{\fscx70\fscy70\alpha&HFF&\t(0,140,\fscx106\fscy106\alpha&H00&)\t(140,240,\fscx100\fscy100)}HARGAI {\c&H00FFE52E&}MASA
+Dialogue: 4,0:01:59.52,0:02:30.00,Box,,0,0,0,,{\pos(308,379)\p1\bord4\blur6\1a&HFF&\3c&H00FFE52E&\3a&H30&}{\fad(180,0)}m 26.0 0 l 438.9375 0 b 453.2973 0 464.9375 11.6402 464.9375 26.0 b 464.9375 40.3598 453.2973 52 438.9375 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 4,0:01:59.52,0:02:30.00,Box,,0,0,0,,{\pos(308,379)\p1\bord2.5\1c&H1A0E05&\1a&H50&\3c&H00FFE52E&}{\fad(180,0)}m 26.0 0 l 438.9375 0 b 453.2973 0 464.9375 11.6402 464.9375 26.0 b 464.9375 40.3598 453.2973 52 438.9375 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 5,0:01:59.52,0:02:30.00,Pill,,0,0,0,,{\pos(540,406)\fad(180,0)}PASANGAN • ANAK • CUCU
+Dialogue: 5,0:02:30.00,0:02:46.60,Label,,0,0,0,,{\pos(540,200)\fad(120,0)}YANG KITA TINGGALKAN:
+Dialogue: 3,0:02:30.00,0:02:46.60,Glow,,0,0,0,,{\pos(767,300)\blur14\alpha&H40&\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,240,\fscx100\fscy100)}SAYANG
+Dialogue: 5,0:02:30.00,0:02:46.60,Big,,0,0,0,,{\pos(540,300)}{\fscx70\fscy70\alpha&HFF&\t(0,140,\fscx106\fscy106\alpha&H00&)\t(140,240,\fscx100\fscy100)}KASIH {\c&H00FFE52E&}SAYANG
+Dialogue: 4,0:02:30.12,0:02:46.60,Box,,0,0,0,,{\pos(313,379)\p1\bord4\blur6\1a&HFF&\3c&H00FFE52E&\3a&H30&}{\fad(180,0)}m 26.0 0 l 428.265625 0 b 442.625425 0 454.265625 11.6402 454.265625 26.0 b 454.265625 40.3598 442.625425 52 428.265625 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 4,0:02:30.12,0:02:46.60,Box,,0,0,0,,{\pos(313,379)\p1\bord2.5\1c&H1A0E05&\1a&H50&\3c&H00FFE52E&}{\fad(180,0)}m 26.0 0 l 428.265625 0 b 442.625425 0 454.265625 11.6402 454.265625 26.0 b 454.265625 40.3598 442.625425 52 428.265625 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 5,0:02:30.12,0:02:46.60,Pill,,0,0,0,,{\pos(540,406)\fad(180,0)}KENANGAN & NILAI HIDUP
+Dialogue: 5,0:02:46.60,0:03:06.40,Label,,0,0,0,,{\pos(540,200)\fad(120,0)}KEKAYAAN SEBENAR:
+Dialogue: 3,0:02:46.60,0:03:06.40,Glow,,0,0,0,,{\pos(711,300)\blur14\alpha&H40&\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,240,\fscx100\fscy100)}TENANG
+Dialogue: 5,0:02:46.60,0:03:06.40,Big,,0,0,0,,{\pos(540,300)}{\fscx70\fscy70\alpha&HFF&\t(0,140,\fscx106\fscy106\alpha&H00&)\t(140,240,\fscx100\fscy100)}HATI {\c&H00FFE52E&}TENANG
+Dialogue: 4,0:02:46.72,0:03:06.40,Box,,0,0,0,,{\pos(318,379)\p1\bord4\blur6\1a&HFF&\3c&H00FFE52E&\3a&H30&}{\fad(180,0)}m 26.0 0 l 417.9375 0 b 432.2973 0 443.9375 11.6402 443.9375 26.0 b 443.9375 40.3598 432.2973 52 417.9375 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 4,0:02:46.72,0:03:06.40,Box,,0,0,0,,{\pos(318,379)\p1\bord2.5\1c&H1A0E05&\1a&H50&\3c&H00FFE52E&}{\fad(180,0)}m 26.0 0 l 417.9375 0 b 432.2973 0 443.9375 11.6402 443.9375 26.0 b 443.9375 40.3598 432.2973 52 417.9375 52 l 26.0 52 b 11.6402 52 0 40.3598 0 26.0 b 0 11.6402 11.6402 0 26.0 0
+Dialogue: 5,0:02:46.72,0:03:06.40,Pill,,0,0,0,,{\pos(540,406)\fad(180,0)}SEMOGA ALLAH BERKATI
+Dialogue: 2,0:00:00.02,0:00:00.86,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ASSALAMUALAIKUM
+Dialogue: 2,0:00:00.86,0:00:01.04,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:00:01.04,0:00:01.36,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SALAM
+Dialogue: 2,0:00:01.36,0:00:01.70,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEJAHTERA
+Dialogue: 2,0:00:01.70,0:00:02.70,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARI
+Dialogue: 2,0:00:02.70,0:00:02.94,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}HARI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}INI
+Dialogue: 2,0:00:02.94,0:00:03.06,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}HARI {\c&H00FFFFFF&}INI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAYA
+Dialogue: 2,0:00:03.06,0:00:03.42,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DUDUK
+Dialogue: 2,0:00:03.42,0:00:03.52,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DUDUK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DI
+Dialogue: 2,0:00:03.52,0:00:03.70,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DUDUK {\c&H00FFFFFF&}DI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TEPI
+Dialogue: 2,0:00:03.70,0:00:04.04,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PANTAI
+Dialogue: 2,0:00:04.04,0:00:05.30,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENGHIRUP
+Dialogue: 2,0:00:05.30,0:00:05.60,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MENGHIRUP {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}UDARA
+Dialogue: 2,0:00:05.60,0:00:05.82,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LAUT
+Dialogue: 2,0:00:05.82,0:00:06.70,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENDENGAR
+Dialogue: 2,0:00:06.70,0:00:06.94,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DERUAN
+Dialogue: 2,0:00:06.94,0:00:07.30,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DERUAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}OMBAK
+Dialogue: 2,0:00:07.30,0:00:07.50,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DERUAN {\c&H00FFFFFF&}OMBAK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:00:07.50,0:00:07.96,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KICAUAN
+Dialogue: 2,0:00:07.96,0:00:08.30,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KICAUAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BURUNG
+Dialogue: 2,0:00:08.30,0:00:09.08,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MELIHAT
+Dialogue: 2,0:00:09.08,0:00:09.52,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ANAK-ANAK
+Dialogue: 2,0:00:09.52,0:00:09.96,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERLARI
+Dialogue: 2,0:00:09.96,0:00:10.46,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KETAWA
+Dialogue: 2,0:00:10.46,0:00:10.74,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KETAWA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:00:10.74,0:00:11.16,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERMAIN
+Dialogue: 2,0:00:11.16,0:00:11.30,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERMAIN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DENGAN
+Dialogue: 2,0:00:11.30,0:00:11.62,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PENUH
+Dialogue: 2,0:00:11.62,0:00:12.14,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}PENUH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KERIANGAN
+Dialogue: 2,0:00:12.14,0:00:13.22,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BETAPA
+Dialogue: 2,0:00:13.22,0:00:13.68,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BETAPA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}CEPATNYA
+Dialogue: 2,0:00:13.68,0:00:13.94,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MASA
+Dialogue: 2,0:00:13.94,0:00:14.40,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MASA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERLALU
+Dialogue: 2,0:00:14.40,0:00:15.18,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAHULU
+Dialogue: 2,0:00:15.18,0:00:15.60,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAHULU {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:00:15.60,0:00:15.84,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAHULU {\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}JUGA
+Dialogue: 2,0:00:15.84,0:00:16.08,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEPERTI
+Dialogue: 2,0:00:16.08,0:00:16.58,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ANAK-ANAK
+Dialogue: 2,0:00:16.58,0:00:16.74,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}ANAK-ANAK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}INI
+Dialogue: 2,0:00:16.74,0:00:18.04,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:00:18.04,0:00:18.62,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERLARI
+Dialogue: 2,0:00:18.62,0:00:19.30,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERMAIN
+Dialogue: 2,0:00:19.30,0:00:19.58,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERMAIN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:00:19.58,0:00:20.02,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENIKMATI
+Dialogue: 2,0:00:20.02,0:00:20.52,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEHIDUPAN
+Dialogue: 2,0:00:20.52,0:00:21.06,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KEHIDUPAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TANPA
+Dialogue: 2,0:00:21.06,0:00:21.40,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TERLALU
+Dialogue: 2,0:00:21.40,0:00:21.94,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMIKIRKAN
+Dialogue: 2,0:00:21.94,0:00:22.24,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}APA
+Dialogue: 2,0:00:22.24,0:00:22.46,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}APA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:00:22.46,0:00:22.66,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}APA {\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}AKAN
+Dialogue: 2,0:00:22.66,0:00:23.02,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERLAKU
+Dialogue: 2,0:00:23.02,0:00:23.20,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERLAKU {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PADA
+Dialogue: 2,0:00:23.20,0:00:23.38,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERLAKU {\c&H00FFFFFF&}PADA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARI
+Dialogue: 2,0:00:23.38,0:00:23.91,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ESOK
+Dialogue: 2,0:00:25.04,0:00:25.72,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TETAPI
+Dialogue: 2,0:00:25.72,0:00:26.40,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BILA
+Dialogue: 2,0:00:26.40,0:00:26.78,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BILA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEMAKIN
+Dialogue: 2,0:00:26.78,0:00:27.12,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DEWASA
+Dialogue: 2,0:00:27.12,0:00:27.80,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:00:27.80,0:00:28.30,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MULA
+Dialogue: 2,0:00:28.30,0:00:29.02,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENGEJAR
+Dialogue: 2,0:00:29.02,0:00:29.88,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SESUATU
+Dialogue: 2,0:00:29.88,0:00:30.56,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:00:30.56,0:00:31.08,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENGEJAR
+Dialogue: 2,0:00:31.08,0:00:31.68,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PEKERJAAN
+Dialogue: 2,0:00:31.68,0:00:32.82,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PANGKAT
+Dialogue: 2,0:00:32.82,0:00:33.28,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}PANGKAT {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}WANG
+Dialogue: 2,0:00:33.28,0:00:33.40,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}PANGKAT {\c&H00FFFFFF&}WANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:00:33.40,0:00:33.70,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARTA
+Dialogue: 2,0:00:33.70,0:00:34.38,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:00:34.38,0:00:34.84,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BEKERJA
+Dialogue: 2,0:00:34.84,0:00:35.18,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KERAS
+Dialogue: 2,0:00:35.18,0:00:35.62,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}UNTUK
+Dialogue: 2,0:00:35.62,0:00:35.88,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}UNTUK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMBINA
+Dialogue: 2,0:00:35.88,0:00:36.36,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEHIDUPAN
+Dialogue: 2,0:00:36.36,0:00:36.44,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KEHIDUPAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:00:36.44,0:00:36.60,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LEBIH
+Dialogue: 2,0:00:36.60,0:00:36.86,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}LEBIH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BAIK
+Dialogue: 2,0:00:36.86,0:00:38.12,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TIDAK
+Dialogue: 2,0:00:38.12,0:00:38.36,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TIDAK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SALAH
+Dialogue: 2,0:00:38.36,0:00:39.40,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MALAH
+Dialogue: 2,0:00:39.40,0:00:39.56,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MALAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:00:39.56,0:00:39.84,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMANG
+Dialogue: 2,0:00:39.84,0:00:40.12,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MEMANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PERLU
+Dialogue: 2,0:00:40.12,0:00:40.60,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERUSAHA
+Dialogue: 2,0:00:40.60,0:00:41.52,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TAPI
+Dialogue: 2,0:00:41.52,0:00:42.22,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PERSOALANNYA
+Dialogue: 2,0:00:42.22,0:00:43.48,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAMPAI
+Dialogue: 2,0:00:43.48,0:00:43.74,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SAMPAI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BILA
+Dialogue: 2,0:00:43.74,0:00:43.92,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SAMPAI {\c&H00FFFFFF&}BILA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:00:43.92,0:00:44.18,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MAHU
+Dialogue: 2,0:00:44.18,0:00:44.58,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MAHU {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENGEJAR
+Dialogue: 2,0:00:44.58,0:00:44.80,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARTA
+Dialogue: 2,0:00:44.80,0:00:46.02,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEHINGGA
+Dialogue: 2,0:00:46.02,0:00:46.20,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SEHINGGA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:00:46.20,0:00:46.54,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TERLUPA
+Dialogue: 2,0:00:46.54,0:00:47.14,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}UNTUK
+Dialogue: 2,0:00:47.14,0:00:47.54,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}UNTUK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENIKMATI
+Dialogue: 2,0:00:47.54,0:00:48.08,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEHIDUPAN
+Dialogue: 2,0:00:48.08,0:00:49.00,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAYA
+Dialogue: 2,0:00:49.00,0:00:49.22,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SAYA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KINI
+Dialogue: 2,0:00:49.22,0:00:49.72,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SAYA {\c&H00FFFFFF&}KINI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEMAKIN
+Dialogue: 2,0:00:49.72,0:00:50.16,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMAHAMI
+Dialogue: 2,0:00:50.16,0:00:50.34,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MEMAHAMI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SATU
+Dialogue: 2,0:00:50.34,0:00:50.99,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PERKARA
+Dialogue: 2,0:00:51.64,0:00:52.40,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}APABILA
+Dialogue: 2,0:00:52.40,0:00:52.70,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}APABILA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMASUKI
+Dialogue: 2,0:00:52.70,0:00:53.04,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}USIA
+Dialogue: 2,0:00:53.04,0:00:53.38,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}USIA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}EMAS
+Dialogue: 2,0:00:53.38,0:00:54.38,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEUTAMAAN
+Dialogue: 2,0:00:54.38,0:00:54.64,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KEUTAMAAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HIDUP
+Dialogue: 2,0:00:54.64,0:00:55.00,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MULA
+Dialogue: 2,0:00:55.00,0:00:55.69,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MULA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERUBAH
+Dialogue: 2,0:00:56.30,0:00:57.06,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAHULU
+Dialogue: 2,0:00:57.06,0:00:57.64,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MUNGKIN
+Dialogue: 2,0:00:57.64,0:00:57.84,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MUNGKIN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:00:57.84,0:00:58.42,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENGIMPIKAN
+Dialogue: 2,0:00:58.42,0:00:58.66,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}RUMAH
+Dialogue: 2,0:00:58.66,0:00:58.88,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}RUMAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:00:58.88,0:00:59.33,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}RUMAH {\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BESAR
+Dialogue: 2,0:00:59.88,0:01:00.14,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KERETA
+Dialogue: 2,0:01:00.14,0:01:00.26,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KERETA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:00.26,0:01:00.52,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEWAH
+Dialogue: 2,0:01:00.52,0:01:00.68,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:01:00.68,0:01:01.16,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SIMPANAN
+Dialogue: 2,0:01:01.16,0:01:01.28,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:01.28,0:01:01.77,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BANYAK
+Dialogue: 2,0:01:02.16,0:01:02.76,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TETAPI
+Dialogue: 2,0:01:02.76,0:01:02.96,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TETAPI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEKARANG
+Dialogue: 2,0:01:02.96,0:01:03.92,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KADANG-KADANG
+Dialogue: 2,0:01:03.92,0:01:04.36,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:04.36,0:01:04.68,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HANYA
+Dialogue: 2,0:01:04.68,0:01:05.40,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENGHARAPKAN
+Dialogue: 2,0:01:05.40,0:01:05.70,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TUBUH
+Dialogue: 2,0:01:05.70,0:01:05.82,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TUBUH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:05.82,0:01:06.10,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TUBUH {\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SIHAT
+Dialogue: 2,0:01:06.10,0:01:07.28,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TIDUR
+Dialogue: 2,0:01:07.28,0:01:07.40,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TIDUR {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:07.40,0:01:07.56,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TIDUR {\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LENA
+Dialogue: 2,0:01:07.56,0:01:08.62,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}FIKIRAN
+Dialogue: 2,0:01:08.62,0:01:08.74,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}FIKIRAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:08.74,0:01:09.12,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TENANG
+Dialogue: 2,0:01:09.12,0:01:09.36,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:01:09.36,0:01:09.88,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KELUARGA
+Dialogue: 2,0:01:09.88,0:01:10.00,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:10.00,0:01:10.52,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SENTIASA
+Dialogue: 2,0:01:10.52,0:01:10.74,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERADA
+Dialogue: 2,0:01:10.74,0:01:10.90,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERADA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DI
+Dialogue: 2,0:01:10.90,0:01:11.18,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERADA {\c&H00FFFFFF&}DI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SISI
+Dialogue: 2,0:01:11.18,0:01:11.96,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:11.96,0:01:12.22,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MULA
+Dialogue: 2,0:01:12.22,0:01:12.48,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00FFFFFF&}MULA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEDAR
+Dialogue: 2,0:01:12.48,0:01:13.32,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BAHAWA
+Dialogue: 2,0:01:13.32,0:01:13.90,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BAHAWA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARTA
+Dialogue: 2,0:01:13.90,0:01:14.08,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:14.08,0:01:14.28,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:14.28,0:01:14.74,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KUMPULKAN
+Dialogue: 2,0:01:14.74,0:01:15.04,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SELAMA
+Dialogue: 2,0:01:15.04,0:01:15.26,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SELAMA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}INI
+Dialogue: 2,0:01:15.26,0:01:15.88,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TIDAK
+Dialogue: 2,0:01:15.88,0:01:16.40,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TIDAK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEMESTINYA
+Dialogue: 2,0:01:16.40,0:01:16.62,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAPAT
+Dialogue: 2,0:01:16.62,0:01:17.48,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAPAT {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMBELI
+Dialogue: 2,0:01:17.48,0:01:17.96,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KESIHATAN
+Dialogue: 2,0:01:17.96,0:01:18.66,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:18.66,0:01:18.98,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MUNGKIN
+Dialogue: 2,0:01:18.98,0:01:19.44,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMPUNYAI
+Dialogue: 2,0:01:19.44,0:01:19.74,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MEMPUNYAI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}WANG
+Dialogue: 2,0:01:19.74,0:01:19.84,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:19.84,0:01:20.08,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BANYAK
+Dialogue: 2,0:01:20.08,0:01:20.80,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TETAPI
+Dialogue: 2,0:01:20.80,0:01:21.44,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KALAU
+Dialogue: 2,0:01:21.44,0:01:21.96,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KALAU {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KESIHATAN
+Dialogue: 2,0:01:21.96,0:01:22.46,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DITARIK
+Dialogue: 2,0:01:22.46,0:01:22.60,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DITARIK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}OLEH
+Dialogue: 2,0:01:22.60,0:01:22.86,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DITARIK {\c&H00FFFFFF&}OLEH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ALLAH
+Dialogue: 2,0:01:22.86,0:01:23.76,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BELUM
+Dialogue: 2,0:01:23.76,0:01:24.12,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BELUM {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TENTU
+Dialogue: 2,0:01:24.12,0:01:24.24,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BELUM {\c&H00FFFFFF&}TENTU {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:24.24,0:01:24.64,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MAMPU
+Dialogue: 2,0:01:24.64,0:01:25.02,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MAMPU {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENIKMATI
+Dialogue: 2,0:01:25.02,0:01:25.40,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEGALA
+Dialogue: 2,0:01:25.40,0:01:25.74,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEMEWAHAN
+Dialogue: 2,0:01:25.74,0:01:26.15,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KEMEWAHAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ITU
+Dialogue: 2,0:01:26.64,0:01:27.24,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MUNGKIN
+Dialogue: 2,0:01:27.24,0:01:27.42,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MUNGKIN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:27.42,0:01:27.84,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMPUNYAI
+Dialogue: 2,0:01:27.84,0:01:28.04,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MEMPUNYAI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}RUMAH
+Dialogue: 2,0:01:28.04,0:01:28.20,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:28.20,0:01:28.38,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BESAR
+Dialogue: 2,0:01:28.38,0:01:29.40,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TETAPI
+Dialogue: 2,0:01:29.40,0:01:29.54,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}APA
+Dialogue: 2,0:01:29.54,0:01:30.22,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}APA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}GUNANYA
+Dialogue: 2,0:01:30.22,0:01:30.48,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}APA {\c&H00FFFFFF&}GUNANYA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}JIKA
+Dialogue: 2,0:01:30.48,0:01:30.74,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:30.74,0:01:30.96,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TIDAK
+Dialogue: 2,0:01:30.96,0:01:31.34,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMPUNYAI
+Dialogue: 2,0:01:31.34,0:01:31.78,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEKUATAN
+Dialogue: 2,0:01:31.78,0:01:32.12,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KEKUATAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}UNTUK
+Dialogue: 2,0:01:32.12,0:01:32.48,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERGERAK
+Dialogue: 2,0:01:32.48,0:01:32.64,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERGERAK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:01:32.64,0:01:33.40,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENIKMATINYA
+Dialogue: 2,0:01:33.40,0:01:34.42,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SATU
+Dialogue: 2,0:01:34.42,0:01:34.56,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SATU {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LAGI
+Dialogue: 2,0:01:34.56,0:01:34.86,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SATU {\c&H00FFFFFF&}LAGI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PERKARA
+Dialogue: 2,0:01:34.86,0:01:35.04,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:35.04,0:01:35.18,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAYA
+Dialogue: 2,0:01:35.18,0:01:35.62,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}FIKIRKAN
+Dialogue: 2,0:01:35.62,0:01:36.76,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}JANGANLAH
+Dialogue: 2,0:01:36.76,0:01:37.46,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}APABILA
+Dialogue: 2,0:01:37.46,0:01:37.62,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}APABILA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:37.62,0:01:37.84,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}APABILA {\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SUDAH
+Dialogue: 2,0:01:37.84,0:01:38.34,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SENANG
+Dialogue: 2,0:01:38.34,0:01:38.76,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:38.76,0:01:39.12,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LUPA
+Dialogue: 2,0:01:39.12,0:01:39.44,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00FFFFFF&}LUPA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SIAPA
+Dialogue: 2,0:01:39.44,0:01:39.72,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DIRI
+Dialogue: 2,0:01:39.72,0:01:39.90,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DIRI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:39.90,0:01:40.14,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DIRI {\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DULU
+Dialogue: 2,0:01:40.14,0:01:41.22,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}JANGAN
+Dialogue: 2,0:01:41.22,0:01:41.44,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}JANGAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LUPA
+Dialogue: 2,0:01:41.44,0:01:41.84,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SUSAH
+Dialogue: 2,0:01:41.84,0:01:42.14,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SUSAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PAYAH
+Dialogue: 2,0:01:42.14,0:01:42.36,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SUSAH {\c&H00FFFFFF&}PAYAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:42.36,0:01:42.58,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PERNAH
+Dialogue: 2,0:01:42.58,0:01:42.78,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}PERNAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:42.78,0:01:43.35,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}PERNAH {\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LALUI
+Dialogue: 2,0:01:44.06,0:01:44.70,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}JANGAN
+Dialogue: 2,0:01:44.70,0:01:44.98,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}JANGAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LUPA
+Dialogue: 2,0:01:44.98,0:01:45.58,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEPADA
+Dialogue: 2,0:01:45.58,0:01:45.78,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KEPADA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ORANG
+Dialogue: 2,0:01:45.78,0:01:45.98,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:01:45.98,0:01:46.20,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PERNAH
+Dialogue: 2,0:01:46.20,0:01:46.72,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMBANTU
+Dialogue: 2,0:01:46.72,0:01:46.88,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MEMBANTU {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:46.88,0:01:47.22,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KETIKA
+Dialogue: 2,0:01:47.22,0:01:47.46,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KETIKA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:47.46,0:01:47.96,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMERLUKAN
+Dialogue: 2,0:01:47.96,0:01:49.06,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:01:49.06,0:01:49.40,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}JANGAN
+Dialogue: 2,0:01:49.40,0:01:49.70,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAMPAI
+Dialogue: 2,0:01:49.70,0:01:50.26,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEMEWAHAN
+Dialogue: 2,0:01:50.26,0:01:50.52,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENJADIKAN
+Dialogue: 2,0:01:50.52,0:01:50.92,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MENJADIKAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:50.92,0:01:51.64,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MEMANDANG
+Dialogue: 2,0:01:51.64,0:01:51.92,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}RENDAH
+Dialogue: 2,0:01:51.92,0:01:52.02,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}RENDAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEPADA
+Dialogue: 2,0:01:52.02,0:01:52.24,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ORANG
+Dialogue: 2,0:01:52.24,0:01:52.46,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}ORANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LAIN
+Dialogue: 2,0:01:52.46,0:01:53.42,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KERANA
+Dialogue: 2,0:01:53.42,0:01:53.96,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KERANA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEHIDUPAN
+Dialogue: 2,0:01:53.96,0:01:54.12,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}INI
+Dialogue: 2,0:01:54.12,0:01:54.64,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}INI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}IBARAT
+Dialogue: 2,0:01:54.64,0:01:55.08,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}INI {\c&H00FFFFFF&}IBARAT {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}RODA
+Dialogue: 2,0:01:55.08,0:01:56.10,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARI
+Dialogue: 2,0:01:56.10,0:01:56.36,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}HARI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}INI
+Dialogue: 2,0:01:56.36,0:01:56.70,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}HARI {\c&H00FFFFFF&}INI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:56.70,0:01:57.04,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERADA
+Dialogue: 2,0:01:57.04,0:01:57.20,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERADA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DI
+Dialogue: 2,0:01:57.20,0:01:57.54,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERADA {\c&H00FFFFFF&}DI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ATAS
+Dialogue: 2,0:01:57.54,0:01:58.14,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ESOK
+Dialogue: 2,0:01:58.14,0:01:58.34,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}ESOK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BELUM
+Dialogue: 2,0:01:58.34,0:01:58.74,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}ESOK {\c&H00FFFFFF&}BELUM {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TENTU
+Dialogue: 2,0:01:58.74,0:01:59.38,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:01:59.40,0:02:00.12,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAHABAT-SAHABAT
+Dialogue: 2,0:02:00.12,0:02:01.48,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAYA
+Dialogue: 2,0:02:01.48,0:02:01.92,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SAYA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BUKAN
+Dialogue: 2,0:02:01.92,0:02:02.38,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENGATAKAN
+Dialogue: 2,0:02:02.38,0:02:02.64,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MENGATAKAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:02:02.64,0:02:02.94,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TIDAK
+Dialogue: 2,0:02:02.94,0:02:03.18,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TIDAK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PERLU
+Dialogue: 2,0:02:03.18,0:02:03.52,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENCARI
+Dialogue: 2,0:02:03.52,0:02:03.99,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MENCARI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARTA
+Dialogue: 2,0:02:04.70,0:02:05.42,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}CARILAH
+Dialogue: 2,0:02:05.42,0:02:05.80,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}CARILAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARTA
+Dialogue: 2,0:02:05.80,0:02:06.70,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BINALAH
+Dialogue: 2,0:02:06.70,0:02:07.16,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BINALAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEKAYAAN
+Dialogue: 2,0:02:07.16,0:02:08.34,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEDIAKANLAH
+Dialogue: 2,0:02:08.34,0:02:08.50,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SEDIAKANLAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MASA
+Dialogue: 2,0:02:08.50,0:02:08.86,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DEPAN
+Dialogue: 2,0:02:08.86,0:02:09.02,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DEPAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}UNTUK
+Dialogue: 2,0:02:09.02,0:02:09.67,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KELUARGA
+Dialogue: 2,0:02:10.34,0:02:11.06,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TETAPI
+Dialogue: 2,0:02:11.06,0:02:11.56,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}JANGAN
+Dialogue: 2,0:02:11.56,0:02:11.82,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}JANGAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAMPAI
+Dialogue: 2,0:02:11.82,0:02:12.48,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SELURUH
+Dialogue: 2,0:02:12.48,0:02:12.88,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEHIDUPAN
+Dialogue: 2,0:02:12.88,0:02:13.02,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KEHIDUPAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:02:13.02,0:02:13.56,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DIHABISKAN
+Dialogue: 2,0:02:13.56,0:02:13.86,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DIHABISKAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}UNTUK
+Dialogue: 2,0:02:13.86,0:02:14.48,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENGUMPUL
+Dialogue: 2,0:02:14.48,0:02:14.76,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MENGUMPUL {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARTA
+Dialogue: 2,0:02:14.76,0:02:16.08,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BELAJARLAH
+Dialogue: 2,0:02:16.08,0:02:16.46,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENIKMATI
+Dialogue: 2,0:02:16.46,0:02:16.70,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MENIKMATI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}APA
+Dialogue: 2,0:02:16.70,0:02:16.88,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:02:16.88,0:02:17.08,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:02:17.08,0:02:17.44,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MILIKI
+Dialogue: 2,0:02:17.44,0:02:18.62,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LUANGKAN
+Dialogue: 2,0:02:18.62,0:02:18.82,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}LUANGKAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MASA
+Dialogue: 2,0:02:18.82,0:02:19.20,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERSAMA
+Dialogue: 2,0:02:19.20,0:02:19.66,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PASANGAN
+Dialogue: 2,0:02:19.66,0:02:20.84,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DEKATI
+Dialogue: 2,0:02:20.84,0:02:21.26,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DEKATI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ANAK-ANAK
+Dialogue: 2,0:02:21.26,0:02:21.42,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:02:21.42,0:02:21.98,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}CUCU-CUCU
+Dialogue: 2,0:02:21.98,0:02:23.14,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARGAI
+Dialogue: 2,0:02:23.14,0:02:23.68,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}HARGAI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAHABAT
+Dialogue: 2,0:02:23.68,0:02:25.10,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}JAGA
+Dialogue: 2,0:02:25.10,0:02:25.54,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}JAGA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KESIHATAN
+Dialogue: 2,0:02:25.54,0:02:26.46,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:02:26.46,0:02:26.66,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}JANGAN
+Dialogue: 2,0:02:26.66,0:02:26.94,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAN {\c&H00FFFFFF&}JANGAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}LUPA
+Dialogue: 2,0:02:26.94,0:02:27.88,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERSYUKUR
+Dialogue: 2,0:02:27.88,0:02:28.08,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERSYUKUR {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DENGAN
+Dialogue: 2,0:02:28.08,0:02:28.42,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}NIKMAT
+Dialogue: 2,0:02:28.42,0:02:28.56,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}NIKMAT {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:02:28.56,0:02:29.15,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}NIKMAT {\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MASIH
+Dialogue: 2,0:02:29.40,0:02:29.50,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ALLAH
+Dialogue: 2,0:02:29.50,0:02:29.96,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}ALLAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERIKAN
+Dialogue: 2,0:02:29.96,0:02:31.06,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KERANA
+Dialogue: 2,0:02:31.06,0:02:31.26,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KERANA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PADA
+Dialogue: 2,0:02:31.26,0:02:31.70,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}AKHIRNYA
+Dialogue: 2,0:02:31.70,0:02:32.20,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:02:32.20,0:02:32.40,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BUKAN
+Dialogue: 2,0:02:32.40,0:02:32.62,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00FFFFFF&}BUKAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HANYA
+Dialogue: 2,0:02:32.62,0:02:32.92,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MAHU
+Dialogue: 2,0:02:32.92,0:02:33.56,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENINGGALKAN
+Dialogue: 2,0:02:33.56,0:02:33.76,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARTA
+Dialogue: 2,0:02:33.76,0:02:34.02,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}HARTA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEPADA
+Dialogue: 2,0:02:34.02,0:02:34.60,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ANAK-ANAK
+Dialogue: 2,0:02:34.60,0:02:35.58,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:02:35.58,0:02:35.80,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}JUGA
+Dialogue: 2,0:02:35.80,0:02:36.12,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00FFFFFF&}JUGA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MAHU
+Dialogue: 2,0:02:36.12,0:02:36.76,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENINGGALKAN
+Dialogue: 2,0:02:36.76,0:02:37.18,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KENANGAN
+Dialogue: 2,0:02:37.18,0:02:38.22,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KASIH
+Dialogue: 2,0:02:38.22,0:02:38.62,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KASIH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAYANG
+Dialogue: 2,0:02:38.62,0:02:38.78,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KASIH {\c&H00FFFFFF&}SAYANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:02:38.78,0:02:39.12,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}NILAI
+Dialogue: 2,0:02:39.12,0:02:39.48,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}NILAI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEHIDUPAN
+Dialogue: 2,0:02:39.48,0:02:39.60,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:02:39.60,0:02:40.03,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BAIK
+Dialogue: 2,0:02:40.64,0:02:41.28,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAYA
+Dialogue: 2,0:02:41.28,0:02:41.50,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SAYA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SUDAH
+Dialogue: 2,0:02:41.50,0:02:41.90,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERUSIA
+Dialogue: 2,0:02:41.90,0:02:42.18,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BERUSIA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}EMAS
+Dialogue: 2,0:02:42.18,0:02:43.44,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEMAKIN
+Dialogue: 2,0:02:43.44,0:02:43.60,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SEMAKIN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAYA
+Dialogue: 2,0:02:43.60,0:02:43.94,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MELALUI
+Dialogue: 2,0:02:43.94,0:02:44.38,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MELALUI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEHIDUPAN
+Dialogue: 2,0:02:44.38,0:02:45.04,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEMAKIN
+Dialogue: 2,0:02:45.04,0:02:45.16,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SEMAKIN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SAYA
+Dialogue: 2,0:02:45.16,0:02:45.73,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PERCAYA
+Dialogue: 2,0:02:46.64,0:02:47.28,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEKAYAAN
+Dialogue: 2,0:02:47.28,0:02:47.70,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KEKAYAAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEBENAR
+Dialogue: 2,0:02:47.70,0:02:47.80,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DI
+Dialogue: 2,0:02:47.80,0:02:48.08,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}USIA
+Dialogue: 2,0:02:48.08,0:02:48.32,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DI {\c&H00FFFFFF&}USIA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}EMAS
+Dialogue: 2,0:02:48.32,0:02:48.84,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BUKANLAH
+Dialogue: 2,0:02:48.84,0:02:49.06,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BUKANLAH {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERAPA
+Dialogue: 2,0:02:49.06,0:02:49.30,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BANYAK
+Dialogue: 2,0:02:49.30,0:02:49.64,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}BANYAK {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HARTA
+Dialogue: 2,0:02:49.64,0:02:49.80,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:02:49.80,0:02:49.98,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:02:49.98,0:02:50.30,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MILIKI
+Dialogue: 2,0:02:50.30,0:02:51.52,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TETAPI
+Dialogue: 2,0:02:51.52,0:02:51.76,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TETAPI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}BERAPA
+Dialogue: 2,0:02:51.76,0:02:52.06,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TENANG
+Dialogue: 2,0:02:52.06,0:02:52.28,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TENANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HATI
+Dialogue: 2,0:02:52.28,0:02:52.46,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}TENANG {\c&H00FFFFFF&}HATI {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:02:52.46,0:02:52.86,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENIKMATI
+Dialogue: 2,0:02:52.86,0:02:53.30,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEHIDUPAN
+Dialogue: 2,0:02:53.30,0:02:54.54,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEMOGA
+Dialogue: 2,0:02:54.54,0:02:54.74,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SEMOGA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}ALLAH
+Dialogue: 2,0:02:54.74,0:02:55.38,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MENGURNIAKAN
+Dialogue: 2,0:02:55.38,0:02:55.60,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:02:55.60,0:02:56.08,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KESIHATAN
+Dialogue: 2,0:02:56.08,0:02:57.26,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KETENANGAN
+Dialogue: 2,0:02:57.26,0:02:57.66,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DAN
+Dialogue: 2,0:02:57.66,0:02:58.22,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEHIDUPAN
+Dialogue: 2,0:02:58.22,0:02:58.36,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}YANG
+Dialogue: 2,0:02:58.36,0:02:58.68,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}YANG {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}PENUH
+Dialogue: 2,0:02:58.68,0:02:59.47,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEBERKATAN
+Dialogue: 2,0:03:00.00,0:03:00.68,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KERANA
+Dialogue: 2,0:03:00.68,0:03:01.10,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KERANA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}AKHIRNYA
+Dialogue: 2,0:03:01.10,0:03:01.66,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:03:01.66,0:03:02.00,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEMUA
+Dialogue: 2,0:03:02.00,0:03:02.16,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}KITA {\c&H00FFFFFF&}SEMUA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HANYA
+Dialogue: 2,0:03:02.16,0:03:02.50,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}MAHU
+Dialogue: 2,0:03:02.50,0:03:02.80,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}MAHU {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}HIDUP
+Dialogue: 2,0:03:02.80,0:03:02.92,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}DENGAN
+Dialogue: 2,0:03:02.92,0:03:03.26,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}DENGAN {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TENANG
+Dialogue: 2,0:03:03.26,0:03:04.46,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}SEBELUM
+Dialogue: 2,0:03:04.46,0:03:04.70,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}SEBELUM {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}TIBA
+Dialogue: 2,0:03:04.70,0:03:05.04,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}WAKTUNYA
+Dialogue: 2,0:03:05.04,0:03:05.30,Cap,,0,0,0,,{\pos(540,1395)}{\c&H00FFFFFF&}WAKTUNYA {\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KITA
+Dialogue: 2,0:03:05.30,0:03:05.86,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEMBALI
+Dialogue: 2,0:03:05.86,0:03:06.40,Cap,,0,0,0,,{\pos(540,1395)\fscx92\fscy92\t(0,90,\fscx100\fscy100)}{\c&H00B4B4B4&\t(0,110,\c&H00FFFFFF&)}KEPADA-NYA
