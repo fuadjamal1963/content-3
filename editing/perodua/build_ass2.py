@@ -77,10 +77,11 @@ for (a, b, label, wpart, cpart, pill) in CALL:
     wW = tw(wpart, F_BIG, 136); cW = tw(cpart, F_BIG, 136)
     total = wW + cW
     x0 = W / 2 - total / 2
+    FS = int(136 * min(1.0, 930 / max(total, 1)))
     if cpart:
         cx = x0 + wW + cW / 2
-        add(3, a, b, "Glow", rf"{{\pos({W//2},{Y_BIG})\blur14\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,240,\fscx100\fscy100)}}{{\alpha&HFF&}}{wpart}{{\alpha&H40&}}{cpart}")
-    big = rf"{{\pos({W//2},{Y_BIG})}}" + pop + wpart + (rf"{{\c{CYAN}}}{cpart}" if cpart else "")
+        add(3, a, b, "Glow", rf"{{\pos({W//2},{Y_BIG})\fs{FS}\blur14\fscx70\fscy70\t(0,140,\fscx106\fscy106)\t(140,240,\fscx100\fscy100)}}{{\alpha&HFF&}}{wpart}{{\alpha&H40&}}{cpart}")
+    big = rf"{{\pos({W//2},{Y_BIG})\fs{FS}}}" + pop + wpart + (rf"{{\c{CYAN}}}{cpart}" if cpart else "")
     add(5, a, b, "Big", big)
     # pill
     pw = tw(pill, F_PILL, 30, 1) + 56; ph = 52; r = ph / 2
